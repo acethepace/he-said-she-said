@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 5-minute circular rewind arc in warm lavender (counter-clockwise arrow tip at top-left) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M34,69 A25,25 0 1,0 34,39"
+        android:strokeWidth="3.8"
+        android:strokeColor="#D0BCFF"
+        android:strokeLineCap="round" />
+    <!-- Rewind arrowhead -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M33.5,32 L34,39 L41,38.5"
+        android:strokeWidth="3.8"
+        android:strokeColor="#D0BCFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Symmetric voice wave bars in soft rose -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M38.5,50 L38.5,58"
+        android:strokeWidth="2.8"
+        android:strokeColor="#EFB8C8"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M42.8,46 L42.8,61"
+        android:strokeWidth="2.8"
+        android:strokeColor="#EFB8C8"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M65.2,46 L65.2,61"
+        android:strokeWidth="2.8"
+        android:strokeColor="#EFB8C8"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M69.5,50 L69.5,58"
+        android:strokeWidth="2.8"
+        android:strokeColor="#EFB8C8"
+        android:strokeLineCap="round" />
+
+    <!-- Centered microphone capsule -->
+    <path
+        android:fillColor="#F5EEFF"
+        android:pathData="M54,40 A4,4 0 0,1 58,44 L58,52 A4,4 0 0,1 54,56 A4,4 0 0,1 50,52 L50,44 A4,4 0 0,1 54,40 Z" />
+    <!-- Microphone cradle, stem, and stand -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M46.5,51 L46.5,52 A7.5,7.5 0 0,0 61.5,52 L61.5,51 M54,59.5 L54,66 M49,66 L59,66"
+        android:strokeWidth="2.8"
+        android:strokeColor="#F5EEFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Allow debug instrumentation runner (running in target process) to resolve test APK helper activities on API 30+ -->
+    <queries>
+        <package android:name="com.hesaidshesaid.test" />
+    </queries>
+</manifest>

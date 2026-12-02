@@ -1,0 +1,31 @@
+# Gradle & build outputs
+.gradle/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local environment config
+local.properties
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# Build artifacts & logs
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.log
+
+# Keystores
+*.jks
+*.keystore
+
+# OS metadata
+.DS_Store
+Thumbs.db
