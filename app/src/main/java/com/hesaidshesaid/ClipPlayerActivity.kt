@@ -151,9 +151,8 @@ class ClipPlayerActivity : ComponentActivity() {
         }
     }
 
-    override fun onNewIntent(intent: Intent?) {
+    override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
-        if (intent == null) return
         setIntent(intent)
         val newClipId = intent.getStringExtra(EXTRA_CLIP_ID)
         if (newClipId != null && newClipId != activeClip?.id) {
